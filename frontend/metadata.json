@@ -1,0 +1,8 @@
+{
+  "name": "HealthyAI",
+  "description": "A comprehensive healthcare booking platform connecting patients with top doctors and facilities in Vietnam. Features AI-powered health assistance, appointment scheduling, and telehealth integration.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
